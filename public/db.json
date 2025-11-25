@@ -1,0 +1,170 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@steam.com",
+      "displayName": "Administrator",
+      "birthDate": "1990-01-01",
+      "walletBalance": 1010000,
+      "role": "admin",
+      "avatar": "/avatars/admin.png",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "6b5b",
+      "username": "binhminh",
+      "password": "123456",
+      "email": "hehe@gmail.com",
+      "displayName": "Minh",
+      "birthDate": "2025-11-01",
+      "walletBalance": 0,
+      "role": "user",
+      "avatar": "/default-avatar.png",
+      "createdAt": "2025-11-25T14:56:30.179Z"
+    }
+  ],
+  "games": [
+    {
+      "id": "1",
+      "name": "The Forest",
+      "category": "Sinh tồn",
+      "price": 200000,
+      "description": "Game sinh tồn kinh dị trong rừng rậm",
+      "publisher": "Endnight Games",
+      "image": "https://via.placeholder.com/400x200/2a475e/ffffff?text=The+Forest",
+      "images": [
+        "https://via.placeholder.com/400x200/2a475e/ffffff?text=The+Forest+1",
+        "https://via.placeholder.com/400x200/2a475e/ffffff?text=The+Forest+2"
+      ],
+      "releaseDate": "2018-04-30",
+      "rating": 4.5
+    },
+    {
+      "id": "2",
+      "name": "Resident Evil Village",
+      "category": "Kinh dị",
+      "price": 350000,
+      "description": "Kinh dị sinh tồn với cốt truyện hấp dẫn",
+      "publisher": "Capcom",
+      "image": "https://via.placeholder.com/400x200/1b2838/ffffff?text=Resident+Evil",
+      "images": [
+        "https://via.placeholder.com/400x200/1b2838/ffffff?text=RE8+1",
+        "https://via.placeholder.com/400x200/1b2838/ffffff?text=RE8+2"
+      ],
+      "releaseDate": "2021-05-07",
+      "rating": 4.8
+    },
+    {
+      "id": "3",
+      "name": "Portal 2",
+      "category": "Giải đố",
+      "price": 150000,
+      "description": "Game giải đố với cơ chế portal độc đáo",
+      "publisher": "Valve",
+      "image": "https://via.placeholder.com/400x200/66c0f4/ffffff?text=Portal+2",
+      "images": [
+        "https://via.placeholder.com/400x200/66c0f4/ffffff?text=Portal+2+1",
+        "https://via.placeholder.com/400x200/66c0f4/ffffff?text=Portal+2+2"
+      ],
+      "releaseDate": "2011-04-19",
+      "rating": 4.9
+    },
+    {
+      "id": "4",
+      "name": "Minecraft",
+      "category": "Sinh tồn",
+      "price": 250000,
+      "description": "Game sinh tồn sáng tạo thế giới block",
+      "publisher": "Mojang",
+      "image": "https://via.placeholder.com/400x200/5c7e10/ffffff?text=Minecraft",
+      "images": [
+        "https://via.placeholder.com/400x200/5c7e10/ffffff?text=Minecraft+1",
+        "https://via.placeholder.com/400x200/5c7e10/ffffff?text=Minecraft+2"
+      ],
+      "releaseDate": "2011-11-18",
+      "rating": 4.7
+    },
+    {
+      "id": "5",
+      "name": "Outlast",
+      "category": "Kinh dị",
+      "price": 180000,
+      "description": "Kinh dị sinh tồn với góc nhìn camera",
+      "publisher": "Red Barrels",
+      "image": "https://via.placeholder.com/400x200/ff4444/ffffff?text=Outlast",
+      "images": [
+        "https://via.placeholder.com/400x200/ff4444/ffffff?text=Outlast+1",
+        "https://via.placeholder.com/400x200/ff4444/ffffff?text=Outlast+2"
+      ],
+      "releaseDate": "2013-09-04",
+      "rating": 4.4
+    },
+    {
+      "id": "6",
+      "name": "The Witness",
+      "category": "Giải đố",
+      "price": 220000,
+      "description": "Game giải đố trên đảo bí ẩn",
+      "publisher": "Thekla, Inc.",
+      "image": "https://via.placeholder.com/400x200/beee11/ffffff?text=The+Witness",
+      "images": [
+        "https://via.placeholder.com/400x200/beee11/ffffff?text=Witness+1",
+        "https://via.placeholder.com/400x200/beee11/ffffff?text=Witness+2"
+      ],
+      "releaseDate": "2016-01-26",
+      "rating": 4.6
+    }
+  ],
+  "cart": [
+    {
+      "id": "7dcd",
+      "userId": "1",
+      "gameId": "1",
+      "addedAt": "2025-11-25T14:42:51.501Z"
+    },
+    {
+      "id": "0841",
+      "userId": "1",
+      "gameId": "1",
+      "addedAt": "2025-11-25T14:43:19.421Z"
+    },
+    {
+      "id": "ba48",
+      "userId": "1",
+      "gameId": "2",
+      "addedAt": "2025-11-25T14:53:38.013Z"
+    },
+    {
+      "id": "bbb9",
+      "userId": "1",
+      "gameId": "3",
+      "addedAt": "2025-11-25T14:55:39.581Z"
+    },
+    {
+      "id": "6215",
+      "userId": "6b5b",
+      "gameId": "3",
+      "addedAt": "2025-11-25T15:09:16.434Z"
+    },
+    {
+      "id": "6913",
+      "userId": "6b5b",
+      "gameId": "4",
+      "addedAt": "2025-11-25T15:09:23.069Z"
+    }
+  ],
+  "library": [],
+  "purchaseHistory": [],
+  "transactions": [
+    {
+      "id": "3bbd",
+      "userId": "1",
+      "amount": 10000,
+      "type": "deposit",
+      "description": "Nạp tiền vào ví",
+      "date": "2025-11-25T14:52:24.036Z"
+    }
+  ]
+}
